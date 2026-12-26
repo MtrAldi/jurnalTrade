@@ -452,6 +452,8 @@ kbd {
   border-radius: var(--radius-md);
   padding: 18px;
   box-shadow: var(--shadow-sm);
+  min-width: 0;
+  overflow: hidden;
 }
 
 .card-header {
@@ -1440,6 +1442,7 @@ table.data-table tbody tr.clickable:hover {
   }
   .content {
     padding: 14px 12px 24px;
+    overflow-x: hidden;
   }
   .form-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1461,15 +1464,98 @@ table.data-table tbody tr.clickable:hover {
 }
 
 @media (max-width: 640px) {
+  .topbar {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+  .topbar-left {
+    width: 100%;
+  }
+  .topbar-controls {
+    width: 100%;
+    gap: 6px;
+  }
+  .topbar-controls .control-compact {
+    flex: 1 1 110px;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 12px;
+    padding: 6px 8px;
+  }
   .kpi-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
   }
+  .kpi-card {
+    padding: 11px 12px;
+    min-width: 0;
+    gap: 4px;
+  }
+  .kpi-label {
+    font-size: 10.5px;
+  }
   .kpi-value {
-    font-size: 17px;
+    font-size: 16px;
+    word-break: break-word;
+  }
+  .kpi-meta {
+    font-size: 11px;
+    gap: 4px;
   }
   .page-title {
     font-size: 15.5px;
+    white-space: normal;
+  }
+  .card {
+    padding: 13px;
+  }
+  .card-header {
+    margin-bottom: 10px;
+    gap: 8px;
+  }
+  .chart-box {
+    height: 210px;
+  }
+  .chart-box-sm {
+    height: 180px;
+  }
+  .chart-box-lg {
+    height: 230px;
+  }
+  .heatmap-header {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .heatmap-month-label {
+    min-width: 96px;
+    font-size: 12.5px;
+  }
+  .heatmap-weekdays,
+  .heatmap-grid {
+    gap: 3px;
+  }
+  .heatmap-cell {
+    min-height: 38px;
+    padding: 3px;
+    border-radius: 5px;
+  }
+  .heatmap-day {
+    font-size: 9.5px;
+  }
+  .heatmap-pnl {
+    font-size: 9px;
+  }
+  .heatmap-cnt {
+    font-size: 8px;
+  }
+  .subtabs {
+    width: 100%;
+  }
+  .subtab {
+    flex: 1;
+    text-align: center;
+    padding: 6px 8px;
+    font-size: 12px;
   }
   .table-wrap.responsive-cards {
     display: none;
