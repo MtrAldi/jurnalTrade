@@ -1,0 +1,6 @@
+server.py
+__pycache__/
+*.pyc
+tests/
+README.md
+.DS_Store
